@@ -322,3 +322,15 @@ noscript { display: block; padding: 1rem; background: var(--paper); }
   .shot.shot-short img { max-height: 100mm; }
   .shot.shot-tall img, .shot-pair .shot img { max-height: 140mm; }
 }
+
+/* 2026-12-23「期末報告總結」單元新增：交叉表（數字靠右、可標重點格）、末欄不淡化的對照表、目的／文獻並列。 */
+.xtab { border-collapse: collapse; font-size: clamp(1.1rem, 2vw, 2rem); line-height: 1.4; }
+.xtab th, .xtab td { padding: .45em 1.1em; border-bottom: 1px solid rgb(28 48 70 / .18); text-align: right; font-weight: 600; }
+.xtab th { border-bottom: 3px solid var(--accent); font-size: .72em; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
+.xtab th:first-child, .xtab td:first-child { text-align: left; }
+.xtab .hi { color: var(--accent); font-weight: 800; }
+.xtab-pair { display: flex; flex-wrap: wrap; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.map-table.plain td:last-child { font-size: inherit; font-weight: 600; color: inherit; }
+.map-table.dense { font-size: clamp(.9rem, 1.35vw, 1.35rem); }
+.map-table .same { color: var(--accent); font-weight: 800; }
+.map-table.plain td.same { color: var(--accent); }
