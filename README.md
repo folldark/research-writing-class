@@ -9,7 +9,7 @@
 - 2026-10-13「研究方法」，52 張；無圖片，範例取自中學生網站 1150313 梯次小論文特優作品；`styles.css` 末尾新增 `.map-table`（三欄對照表）、`.premises.purpose`（研究目的清單）、`.premises.checklist`（七項檢查表）、`.premises.two-col`（直向排序的雙欄清單）四組版面
 - 2026-10-21「資料視覺化」，23 張；沿用 114-2（505）2026-05-07 的 reveal.js 版投影片改寫成本課版型，正文不變。圖表用 Chart.js 4.4.1，檔案放在單元 `assets/chart.umd.min.js`（MIT 授權，自 jsDelivr 下載後納入 repo，不連外部 CDN），圖表資料與設定在 `assets/charts.js`；`styles.css` 末尾新增 `.stat-pair`（大數字對照）、`.chart-box`／`.chart-wide`／`.chart-split`／`.chart-pair`（圖表容器）。第 4 張原版把出手數與命中率畫在同一軸，改拆成兩張小圖。第 7 張是 NBAU 粉專的球員頭像版散布圖（`assets/nbau-3pt-headshots.jpg`，Stats via NBA.com 2025-03-14，版權屬原作者、僅課堂引用），配 `styles.css` 末尾新增的 `.figure-slide`／`.poster-figure`（直式海報圖片頁）
 - 2026-11-17「研究流程與研究架構」，33 張；範例是 5 篇真實作品的「參、研究方法」截圖（見下方〈2026-11-17 範例截圖〉），全文 PDF 放在 502 課程 Drive，僅分享給 Classroom 學生群組。第 15–17、22、31 張是依原稿要求補充的內容，投影片上以「補充」標籤標示。`styles.css` 末尾新增 `.shot-slide`／`.shot`（白底截圖卡片，`.shot-short`、`.shot-tall` 調整限高）、`.shot-pair`（兩張截圖並排）、`.shot-split`（左文右圖）
-- 2026-12-23「期中報告總結」，41 張；原名「期末報告總結」，當日更正，舊資料夾只留轉址頁；例子取自 502 各組 12/20 週快照，只寫組別與原文短句、不寫姓名；交叉表數字皆為示意並於投影片標示。`styles.css` 末尾新增 `.xtab`／`.xtab-pair`（交叉表）、`.map-table.plain`（末欄不淡化）、`.map-table.dense`（長句表格）、`.map-table .same`（標示相同標題）
+- 2026-12-23「期中報告總結」，42 張；原名「期末報告總結」，當日更正，舊資料夾只留轉址頁；例子取自 502 各組 12/20 週快照，只寫組別與原文短句、不寫姓名；交叉表數字皆為示意並於投影片標示。`styles.css` 末尾新增 `.xtab`／`.xtab-pair`（交叉表）、`.map-table.plain`（末欄不淡化）、`.map-table.dense`（長句表格）、`.map-table .same`（標示相同標題）
 
 ## 目錄結構
 
